@@ -1,0 +1,65 @@
+Part differences by difficulty, at a glance
+
+{| class="wikitable"
+|-
+! Classic
+! Easy
+! Medium
+! Hard
+|-
+| Grey Greenhouse | ✗ | ✗ | ✓ | ✓ |
+|-
+| Red Greenhouse | ✓ | ✓ | ✓ | ✓ |
+|-
+| Blue Greenhouse | ✓ | ✓ | ✓ | ✓ |
+|-
+| Yellow Greenhouse | ✓ | ✓ | ✗ | ✗ |
+|-
+| Expanding Greenhouse | ✗ | ✗ | ✓ | ✓ |
+|-
+| Algae Greenhouse | ✗ | ✗ | ✓ | ✓ |
+|-
+| BioReactor | ✓ | ✓ | ✓ | ✓ |
+|-
+| MicroBiome | ✓ | ✓ | ✓ | ✓ |
+|-
+| Koylent Machine | ✗ | ✗ | ✓ | ✓ |
+|-
+| Cryogenic Atmospheric Seperator | ✗ | ✗ | ✓ | ✓ |
+|-
+| Red Compressor | ✓ | ✓ | ✓ | ✓ |
+|-
+| Grey Compressor | ✗ | ✗ | ✓ | ✓ |
+|-
+| White Compressor | ✗ | ✗ | ✓ | ✓ |
+|-
+| Green Compressor | ✗ | ✗ | ✓ | ✓ |
+|-
+| Station Hub 1 | ✓ | ✓ | ✗ | ✗ |
+|-
+| Station Hub 2 | ✓ | ✓ | ✗ | ✗ |
+|-
+| Agricultural Study | ✓ | ✓ | ✓ | ✓ |
+|-
+| Plant Respiration Study | ✓ | ✓ | ✓ | ✓ |
+|-
+| Biological Systems Study | ✓ | ✓ | ✓ | ✓ |
+|-
+| Round CO2 Tank | ✓ | ✓ | ✓ | ✓ |
+|-
+| Round O2 Tank | ✓ | ✓ | ✗ | ✗ |
+|-
+| Long CO2 Tank | ✓ | ✓ | ✓ | ✓ |
+|-
+| Long O2 Tank | ✓ | ✓ | ✗ | ✗ |
+|-
+| Long H2O Tank | ✓ | ✓ | ✓ | ✓ |
+|-
+| Seed Bank | ✗ | ✗ | ✓ | ✓ |
+|-
+| Flat Food Container | ✗ | ✗ | ✓ | ✓ |
+|-
+| Basic Food Container | ✗ | ✗ | ✓ | ✓ |
+|-
+| Triple Size Food Container | ✗ | ✗ | ✓ | ✓ |
+|}

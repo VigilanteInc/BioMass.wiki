@@ -31,6 +31,7 @@ Part differences by difficulty, at a glance
 |-
 | Cryogenic Atmospheric Separator || ✗ || ✗ || ✓ || ✓ 
 |-
+|
 |-
 | Red Compressor || ✓ || ✓ || ✓ || ✓ 
 |-
@@ -40,6 +41,7 @@ Part differences by difficulty, at a glance
 |-
 | Green Compressor || ✗ || ✗ || ✓ || ✓ 
 |-
+|
 |-
 | Agricultural Study || ✓ || ✓ || ✓ || ✓ 
 |-
@@ -47,6 +49,7 @@ Part differences by difficulty, at a glance
 |-
 | Biological Systems Study || ✓ || ✓ || ✓ || ✓ 
 |-
+|
 |-
 | Station Hub 1 || ✓ || ✓ || ✗ || ✗ 
 |-

@@ -1,19 +1,5 @@
 Part differences by difficulty, at a glance
 
-{| class="wikitable"
-|-
-! Header 1
-! Header 2
-! Header 3
-|-
-| row 1, cell 1
-| row 1, cell 2
-| row 1, cell 3
-|-
-| row 2, cell 1
-| row 2, cell 2
-| row 2, cell 3
-|}
 
 {| class="wikitable"
 |-
@@ -25,57 +11,57 @@ Part differences by difficulty, at a glance
 |-
 | Grey Greenhouse || ✗ || ✗ || ✓ || ✓ 
 |-
-| Red Greenhouse | ✓ | ✓ | ✓ | ✓ |
+| Red Greenhouse || ✓ || ✓ || ✓ || ✓ 
 |-
-| Blue Greenhouse | ✓ | ✓ | ✓ | ✓ |
+| Blue Greenhouse || ✓ || ✓ || ✓ || ✓ 
 |-
-| Yellow Greenhouse | ✓ | ✓ | ✗ | ✗ |
+| Yellow Greenhouse || ✓ || ✓ || ✗ || ✗ 
 |-
-| Expanding Greenhouse | ✗ | ✗ | ✓ | ✓ |
+| Expanding Greenhouse || ✗ || ✗ || ✓ || ✓ 
 |-
-| Algae Greenhouse | ✗ | ✗ | ✓ | ✓ |
+| Algae Greenhouse || ✗ || ✗ || ✓ || ✓ 
 |-
-| BioReactor | ✓ | ✓ | ✓ | ✓ |
+| BioReactor || ✓ || ✓ || ✓ || ✓ 
 |-
-| MicroBiome | ✓ | ✓ | ✓ | ✓ |
+| MicroBiome || ✓ || ✓ || ✓ || ✓ 
 |-
-| Koylent Machine | ✗ | ✗ | ✓ | ✓ |
+| Koylent Machine || ✗ || ✗ || ✓ || ✓ 
 |-
-| Cryogenic Atmospheric Seperator | ✗ | ✗ | ✓ | ✓ |
+| Cryogenic Atmospheric Separator || ✗ || ✗ || ✓ || ✓ 
 |-
-| Red Compressor | ✓ | ✓ | ✓ | ✓ |
+| Red Compressor || ✓ || ✓ || ✓ || ✓ 
 |-
-| Grey Compressor | ✗ | ✗ | ✓ | ✓ |
+| Grey Compressor || ✗ || ✗ || ✓ || ✓ 
 |-
-| White Compressor | ✗ | ✗ | ✓ | ✓ |
+| White Compressor || ✗ || ✗ || ✓ || ✓ 
 |-
-| Green Compressor | ✗ | ✗ | ✓ | ✓ |
+| Green Compressor || ✗ || ✗ || ✓ || ✓ 
 |-
-| Station Hub 1 | ✓ | ✓ | ✗ | ✗ |
+| Station Hub 1 || ✓ || ✓ || ✗ || ✗ 
 |-
-| Station Hub 2 | ✓ | ✓ | ✗ | ✗ |
+| Station Hub 2 || ✓ || ✓ || ✗ || ✗ 
 |-
-| Agricultural Study | ✓ | ✓ | ✓ | ✓ |
+| Agricultural Study || ✓ || ✓ || ✓ || ✓ 
 |-
-| Plant Respiration Study | ✓ | ✓ | ✓ | ✓ |
+| Plant Respiration Study || ✓ || ✓ || ✓ || ✓ 
 |-
-| Biological Systems Study | ✓ | ✓ | ✓ | ✓ |
+| Biological Systems Study || ✓ || ✓ || ✓ || ✓ 
 |-
-| Round CO2 Tank | ✓ | ✓ | ✓ | ✓ |
+| Round CO2 Tank || ✓ || ✓ || ✓ || ✓ 
 |-
-| Round O2 Tank | ✓ | ✓ | ✗ | ✗ |
+| Round O2 Tank || ✓ || ✓ || ✗ || ✗ 
 |-
-| Long CO2 Tank | ✓ | ✓ | ✓ | ✓ |
+| Long CO2 Tank || ✓ || ✓ || ✓ || ✓ 
 |-
-| Long O2 Tank | ✓ | ✓ | ✗ | ✗ |
+| Long O2 Tank || ✓ || ✓ || ✗ || ✗ 
 |-
-| Long H2O Tank | ✓ | ✓ | ✓ | ✓ |
+| Long H2O Tank || ✓ || ✓ || ✓ || ✓ 
 |-
-| Seed Bank | ✗ | ✗ | ✓ | ✓ |
+| Seed Bank || ✗ || ✗ || ✓ || ✓ 
 |-
-| Flat Food Container | ✗ | ✗ | ✓ | ✓ |
+| Flat Food Container || ✗ || ✗ || ✓ || ✓ 
 |-
-| Basic Food Container | ✗ | ✗ | ✓ | ✓ |
+| Basic Food Container || ✗ || ✗ || ✓ || ✓ 
 |-
-| Triple Size Food Container | ✗ | ✗ | ✓ | ✓ |
+| Triple Size Food Container || ✗ || ✗ || ✓ || ✓ 
 |}

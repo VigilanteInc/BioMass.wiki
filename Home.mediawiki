@@ -21,6 +21,7 @@ Part differences by difficulty, at a glance
 |-
 | Algae Greenhouse || ✗ || ✗ || ✓ || ✓ 
 |-
+|-
 | BioReactor || ✓ || ✓ || ✓ || ✓ 
 |-
 | MicroBiome || ✓ || ✓ || ✓ || ✓ 
@@ -28,6 +29,7 @@ Part differences by difficulty, at a glance
 | Koylent Machine || ✗ || ✗ || ✓ || ✓ 
 |-
 | Cryogenic Atmospheric Separator || ✗ || ✗ || ✓ || ✓ 
+|-
 |-
 | Red Compressor || ✓ || ✓ || ✓ || ✓ 
 |-
@@ -37,15 +39,17 @@ Part differences by difficulty, at a glance
 |-
 | Green Compressor || ✗ || ✗ || ✓ || ✓ 
 |-
-| Station Hub 1 || ✓ || ✓ || ✗ || ✗ 
-|-
-| Station Hub 2 || ✓ || ✓ || ✗ || ✗ 
 |-
 | Agricultural Study || ✓ || ✓ || ✓ || ✓ 
 |-
 | Plant Respiration Study || ✓ || ✓ || ✓ || ✓ 
 |-
 | Biological Systems Study || ✓ || ✓ || ✓ || ✓ 
+|-
+|-
+| Station Hub 1 || ✓ || ✓ || ✗ || ✗ 
+|-
+| Station Hub 2 || ✓ || ✓ || ✗ || ✗ 
 |-
 | Round CO2 Tank || ✓ || ✓ || ✓ || ✓ 
 |-

@@ -21,6 +21,7 @@ Part differences by difficulty, at a glance
 |-
 | Algae Greenhouse || ✗ || ✗ || ✓ || ✓ 
 |-
+|
 |-
 | BioReactor || ✓ || ✓ || ✓ || ✓ 
 |-

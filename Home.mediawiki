@@ -2,7 +2,7 @@ BioMass
 
 A biology-related mod for Kerbal Space Program
 
-*[[classicPartFlow| Flow chart]] showing all "classic" part interactions, and connections with TAC Life Support
+*[[Classic parts and their interconnections| Flow chart]] showing all "classic" part interactions, and connections with TAC Life Support
 *Medium and Hard level of difficulty have more complex interactions:
 **[[compressorFlow| Compressor flow chart]] showing the gas inputs and outputs
 **The heart of BioMass, the [[greenhouseFlow| Greenhouse flow chart]] can seem intimidating, but is relatively straight forward.

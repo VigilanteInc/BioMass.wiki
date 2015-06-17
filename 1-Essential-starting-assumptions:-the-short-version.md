@@ -1,4 +1,4 @@
-On its surface, the idea of making a mod for KSP that introduces biological processes to simulate plant growth, and biofuel production seems simple enough, but to do it correctly in a somewhat realistic fashion is quite complicated. Suffice it to say that there are a number of obstacles, and to get around them BioMass makes a few assumptions, and simplifications. If you are interested in the nitty-gritty details, see .
+On its surface, the idea of making a mod for KSP that introduces biological processes to simulate plant growth, and biofuel production seems simple enough, but to do it correctly in a somewhat realistic fashion is quite complicated. Suffice it to say that there are a number of obstacles, and to get around them BioMass makes a few assumptions, and simplifications. If you are interested in the nitty-gritty details, see [Essential starting assumptions: the long version](2 Essential starting assumptions: the long version).
 
 First, we need to know what the stock KSP fuels are. If we don't know what they are, we can't accurately make them from simpler components like oxygen gas, hydrogen gas, and carbon dioxide.
 
@@ -33,4 +33,3 @@ BioCake + Oxygen + Kethane gas ---> LiquidFuel + Hydrogen gas + Oxygen + CO2
 4(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) + 3(O<sub>2</sub>) + 6(CH<sub>4</sub>) ---> 2(C<sub>12</sub>H<sub>26</sub>) + 10(H<sub>2</sub>) + 9(O<sub>2</sub>) + 6(CO<sub>2</sub>)
 
 The beauty of making sure things balance (besides the fact that it makes sure your crafts are not magically gaining or losing mass) is that the outputs of different parts become inputs to others. The BioCake and oxygen harvested from greenhouses is combined with Kethane gas from breakdown of biological waste in the MicroBiome. These yield LiquidFuel for use in engines, oxygen for keeping Kerbals alive or compressing to make Oxidizer, and carbon dioxide to keep photosynthesis going in the greenhouses.
-

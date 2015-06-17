@@ -1,4 +1,4 @@
-On it's surface, the idea of making a mod for KSP that introduces biological processes to simulate plant growth, and biofuel production seems simple enough, but to do it correctly in a somewhat realistic fashion is quite complicated. Suffice it to say that there are a number of obstacles, and to get around them BioMass makes a few assumptions, and simplifications. If you are interested in the nitty-gritty details, see Essential starting assumptions: the long version.
+On its surface, the idea of making a mod for KSP that introduces biological processes to simulate plant growth, and biofuel production seems simple enough, but to do it correctly in a somewhat realistic fashion is quite complicated. Suffice it to say that there are a number of obstacles, and to get around them BioMass makes a few assumptions, and simplifications. If you are interested in the nitty-gritty details, see Essential starting assumptions: the long version.
 
 First, we need to know what the stock KSP fuels are. If we don't know what they are, we can't accurately make them from simpler components like oxygen gas, hydrogen gas, and carbon dioxide.
 

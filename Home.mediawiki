@@ -22,13 +22,11 @@ Part differences by difficulty, at a glance
 ! Medium
 ! Hard
 |-
-| Grey Greenhouse || ✗ || ✗ || ✓ || ✓ 
-|-
 | Red Greenhouse || ✓ || ✓ || ✓ || ✓ 
 |-
 | Blue Greenhouse || ✓ || ✓ || ✓ || ✓ 
 |-
-| Yellow Greenhouse || ✓ || ✓ || ✗ || ✗ 
+| Yellow Greenhouse || ✓ || ✓ || ✓ || ✓ 
 |-
 | Expanding Greenhouse || ✗ || ✗ || ✓ || ✓ 
 |-

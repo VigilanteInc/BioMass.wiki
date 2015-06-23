@@ -31,3 +31,5 @@ The kethane gas compressor can compress kethane gas to kethane. The compression 
 
 The release valve works a factor of ten faster rate than compression, requiring only 100 seconds to convert 1L of kethane to 620.98L of hydrogen.
 
+# Quick graphical summary for hard and medium
+![](https://lh3.googleusercontent.com/-JHHUMk34tq8/VAQSJAdgAhI/AAAAAAAAGjU/Wx5B2HFqYzA/s652/Compressors.jpg)

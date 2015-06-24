@@ -1,5 +1,3 @@
-# The BioReactor
-
 The BioReactor is where fuels are made from products produced in the greenhouse, and is one of the parts in which assumptions about the chemical formulae of reactants and products, as well as their densities, matters in the calculations to maintain a mass balance.
 
 <table><tr><td>

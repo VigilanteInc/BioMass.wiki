@@ -29,6 +29,8 @@ The BioReactor is where fuels are made from products produced in the greenhouse,
 <li> <a href="#easyyield">Yield</a>
 </ul>
 </ul>
+</td><td>
+<img src="https://lh3.googleusercontent.com/-G50EflUkNzY/VYsWDRhvUYI/AAAAAAAAKDg/34haGdyPwAQ/s375/BioReactor.png" alt="The BioReactor">
 </td></tr></table>
 
 ## <a name="#hardmedium">Hard and medium</a>

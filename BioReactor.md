@@ -4,7 +4,7 @@ The BioReactor is where fuels are made from products produced in the greenhouse,
 
 <table><tr><td>
 <ul>
-<li><a href="#hardmedium">Hard and medium</a>
+<li><a href="#hard-and-medium">Hard and medium</a>
 <ul>
 <li> <a href="#harddescription">Description</a>
 <li> <a href="#hardassumption">Assumptions</a>

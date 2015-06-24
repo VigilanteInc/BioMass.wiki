@@ -4,7 +4,7 @@ The BioReactor is where fuels are made from products produced in the greenhouse,
 
 <table><tr><td>
 <ul>
-<li><a href="#">Hard and medium</a>
+<li><a href="#hardmedium">Hard and medium</a>
 <ul>
 <li> <a href="#harddescription">Description</a>
 <li> <a href="#hardassumption">Assumptions</a>
@@ -31,7 +31,7 @@ The BioReactor is where fuels are made from products produced in the greenhouse,
 </ul>
 </td></tr></table>
 
-## Hard and medium
+## <a name="#hardmedium">Hard and medium</a>
 <a name="harddescription">Description</a> 
 > Based on biofuel designs in use at the end of the war, the bioreactor is a space-ready, state-of-the-art hydrothermal liquefaction and catalytic hydrothermal gasification reactor and refinery. A combination of high temperature and pressure, coupled with extremophile microorganisms growing on the specially constructed interior surfaces generate a series of intermediate compounds that even scientists find boring to keep track of. Let's just say that biocake goes in and liquid fuel comes out...along with gasses and sometimes water.
 

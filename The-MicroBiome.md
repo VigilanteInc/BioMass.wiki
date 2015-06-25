@@ -15,6 +15,7 @@ The MicroBiome part is where microbes (and maybe mystery goo?) work to break org
 </ul>
 <li><a href="#the-water-valve">The Water Valve</a>
 </ul>
+<li><a href="#flow-of-materials-image">Flow of materials (image)</a>
 </ul>
 </td><td>
 <img src="https://lh3.googleusercontent.com/-3lFWVYZYkPE/VYsd2K40ssI/AAAAAAAAKD8/xtuo0lo4fgk/s395/MicroBiome.png" alt="The MicroBiome">

@@ -2,8 +2,19 @@ The MicroBiome part is where microbes (and maybe mystery goo?) work to break org
 
 <table><tr><td>
 <ul>
-<li>Links to the text below (TBD)
-
+<li>Hard and Medium
+<ul>
+<li>Description
+<li>Assumptions
+<li>The Equations
+<ul>
+<li>BioMass, BioCake, Seed, and Food Breakdown
+<li>LiquidFuel Breakdown
+<li>Waste Breakdown
+<li>Kethane Production and Breakdown
+</ul>
+<li>The Water Valve
+</ul>
 </ul>
 </td><td>
 <img src="https://lh3.googleusercontent.com/-3lFWVYZYkPE/VYsd2K40ssI/AAAAAAAAKD8/xtuo0lo4fgk/s395/MicroBiome.png" alt="The MicroBiome">

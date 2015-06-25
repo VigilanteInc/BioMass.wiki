@@ -33,4 +33,4 @@ The Koylent Maker can be used to generate Food for integration with TAC-Life Sup
 * Under optimal conditions, the Koylent Maker will produce 125.62L (446.99kg)of Food in one Kerbin day.
 
 ###Flow of materials (image)
-![](the flow chart url goes here)
+![](https://lh3.googleusercontent.com/-qJZ3t0UXsJc/VAeQpv59W7I/AAAAAAAAGkE/qic9Z45GNLk/s457/KoylentMaker.jpg)

@@ -16,7 +16,7 @@ The Koylent Maker can be used to generate Food for integration with TAC-Life Sup
 
 ## Hard and medium
 ######Description
-> When you are low on food and far from home things can look bleak. To stave off sure depression, DG Aero-Space has designed the Koylent Maker to supply all your food-on-the-go needs. Various vacuums and pistons combine biocake and seeds into a gastronomic delight DG Aero-Space calls "Koylent, though most just call it "food."
+> When you are low on food and far from home things can look bleak. To stave off sure depression, DG Aero-Space has designed the Koylent Maker to supply all your food-on-the-go needs. Various vacuums and pistons combine biocake and seeds into a gastronomic delight DG Aero-Space calls "Koylent", though most just call it "food."
 
 ### Assumptions and simplifications
 * **BioCake** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the Kerbal density of dry bamboo

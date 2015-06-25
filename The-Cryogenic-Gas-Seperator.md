@@ -4,9 +4,9 @@ The Koylent Maker can be used to generate Food for integration with TAC-Life Sup
 <ul>
 <li><a href="#hard-and-medium">Hard and medium</a>
 <ul>
-<li> <a href="#harddescription">Description</a>
-<li> <a href="#hardassumption">Assumptions</a>
-<li> <a href="#hardyields">Yields</a>
+<li> <a href="#description">Description</a>
+<li> <a href="#assumptions">Assumptions</a>
+<li> <a href="#yields">Yields</a>
 <ul>
 <li> <a href="#mediumyield">Medium</a>
 <li> <a href="#hardyield">Hard</a>

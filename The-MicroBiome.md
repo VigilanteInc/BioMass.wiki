@@ -55,4 +55,5 @@ CO<sub>2</sub> + 2(H<sub>2</sub>) <---> CH<sub>4</sub> + O<sub>2</sub>
 ######The Water Valve
 Turning on the water valve will allow **water** and **Waste** to mix, producing **WasteWater** for use in the Greenhouses.
 
+#####Flow of materials (image)
 ![](https://lh3.googleusercontent.com/-XVrMDRhOKQ4/VA6ek40c1xI/AAAAAAAAGlU/ikVTDeArGGQ/s640/ComplexMicrobiome.jpg)

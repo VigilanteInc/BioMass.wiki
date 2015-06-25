@@ -11,7 +11,7 @@ The Koylent Maker can be used to generate Food for integration with TAC-Life Sup
 <li><a href="#flow-of-materials-image">Flow of materials (image)</a>
 </ul>
 </td><td>
-<img src="url.goes.here">
+<img src="https://lh3.googleusercontent.com/-IZecWdDA9dc/VYxfohKirHI/AAAAAAAAKFs/wGZeGF1s_z4/s380/Screenshot%2525202015-06-25%25252013.06.45.png">
 </td></tr></table>
 
 ## Hard and medium

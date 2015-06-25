@@ -6,8 +6,8 @@ The BioReactor is where fuels are made from products produced in the greenhouse,
 <ul>
 <li> <a href="#harddescription">Description</a>
 <li> <a href="#hardassumption">Assumptions</a>
-<li> <a href="#hardpathone">Pathway #1: BioCake + KH4</a>
-<li> <a href="#hardpathtwo">Pathway #2: BioCake + H2</a>
+<li> <a href="#hardpathone">Pathway #1: BioCake + KH<sub>4</sub></a>
+<li> <a href="#hardpathtwo">Pathway #2: BioCake + H<sub>2</sub></a>
 <li> <a href="#hardinteraction">The interaction of Pathway #1 and #2</a>
 <li> <a href="#hardyields">Yields</a>
 <ul>
@@ -47,9 +47,9 @@ Both yield LiquidFuel and other gasses in a mass balanced fashion.
 * LiquidFuel is kerosene(RP-1): C<sub>12</sub>H<sub>26</sub>
 
 ###### <a name="hardpathone">Pathway #1: BioCake+KH<sub>4</sub> Rxn</a>
-* 4(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) + 3(O<sub>2</sub>) + 6(KH<sub>4</sub>) ---> 2(C<sub>12</sub>H<sub>26</sub>) + 10(H<sub>2</sub>) + 9(O<sub>2</sub>) + 6(CO<sub>2</sub>)<p>
+* 4(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) + 3(O<sub>2</sub>) + 6(CH<sub>4</sub>) ---> 2(C<sub>12</sub>H<sub>26</sub>) + 10(H<sub>2</sub>) + 9(O<sub>2</sub>) + 6(CO<sub>2</sub>)<p>
 but this is simplified for the mod as<p>
-* 4(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) + 6(KH<sub>4</sub>) ---> 2(C<sub>12</sub>H<sub>26</sub>) + 10(H<sub>2</sub>) + 6(O<sub>2</sub>) + 6(CO<sub>2</sub>)
+* 4(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) + 6(CH<sub>4</sub>) ---> 2(C<sub>12</sub>H<sub>26</sub>) + 10(H<sub>2</sub>) + 6(O<sub>2</sub>) + 6(CO<sub>2</sub>)
 
 ###### <a name="hardpathtwo">Pathway #2: BioCake+H<sub>2</sub> Rxn</a>
 * 4(C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) + 2(H<sub>2</sub>) ---> 2(C<sub>12</sub>H<sub>26</sub>) + 12(O<sub>2</sub>)

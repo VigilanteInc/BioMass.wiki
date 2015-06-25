@@ -21,25 +21,25 @@ There are eight different biochemical processes simulated in this part, none of 
 * **Seeds** are simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses an average Kerbal density for seeds
 * **Food** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the density provided by TAC-Life Support
 * **LiquidFuel** is kerosene(RP-1): C<sub>12</sub>H<sub>26</sub>, and uses the Kerbal density
-* **Waste** is methanedoil (CH2(OH)2), but uses the TAC-Life Support density
+* **Waste** is methanedoil (CH<sub>2</sub>(OH)<sub>2</sub>), but uses the TAC-Life Support density
 * **Kethane gas** (KH<sub>4</sub>) is same a real-word methane (CH<sub>4</sub>) and uses the Kerbal density
 
 #####The equations
 ######BioMass, BioCake, Seed, and Food Breakdown
-C6H12O6 ---> 3(CO2) + 3(CH4)
+C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> ---> 3(CO<sub>2</sub>) + 3(CH<sub>4</sub>)
 
 Note that, even though the same reaction is used for all inputs and the outputs have the same masses, the differences in density result in differences in resulting liters.
 
 ######LiquidFuel Breakdown
-C12H26 + 6(O2) ---> 6(CO2) + 6(KH4) + H2
+C<sub>12</sub>H<sub>26</sub> + 6(O<sub>2</sub>) ---> 6(CO<sub>2</sub>) + 6(CH<sub>4</sub>) + H<sub>2</sub>
 
 ######Waste Breakdown
-CH2(OH)2 ---> O2 + CH4
+CH<sub>2</sub>(OH)<sub>2</sub> ---> O<sub>2</sub> + CH<sub>4</sub>
 
 ######Kethane Production and Breakdown
-BioMass has included a mechanism where **Kethane gas** will be broken down into **CO2** and **H2** in the presence of **O2**. This means that if the player wants to produce **Kethane gas**, they need to run a **kethane** compressor to remove it as soon as it is produced, or use an **oxygen** compressor to maintain a anaerobic(oxygen free) environment. The latter method means **LiquidFuel** breakdown will be impossible.
+BioMass has included a mechanism where **Kethane gas** will be broken down into **CO<sub>2</sub>** and **H<sub>2</sub>** in the presence of **O<sub>2</sub>**. This means that if the player wants to produce **Kethane gas**, they need to run a **kethane** compressor to remove it as soon as it is produced, or use an **oxygen** compressor to maintain a anaerobic(oxygen free) environment. The latter method means **LiquidFuel** breakdown will be impossible.
 
-CO2 + 2(H2) <---> CH4 + O2
+CO<sub>2</sub> + 2(H<sub>2</sub>) <---> CH<sub>4</sub> + O<sub>2</sub>
 
 ######The Water Valve
 Turning on the water valve will allow **water** and **Waste** to mix, producing **WasteWater** for use in the Greenhouses.

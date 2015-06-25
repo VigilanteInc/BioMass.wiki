@@ -28,9 +28,9 @@ The Koylent Maker can be used to generate Food for integration with TAC-Life Sup
 * **Food** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the density provided by TAC-Life Support
 * 0.005L (0.007875kg) of BioCake, combined with 0.005L (0.0128188kg) of Seeds will produce 0.005815557L (0.020693793kg) of Food. We know those liter values don't seem to make sense, but trust us: the reaction is mass balanced. The problem is that we have to mix real-world densities for TAC-Life Support's Food with Kerbal densities (which are 4.5x greater than real-world) for BioCake and Seeds.
 
-######<a name="hardyields">Yields</a>
+###Yields
 <a name="mediumyield">Medium and Hard: 
 * Under optimal conditions, the Koylent Maker will produce 125.62L (446.99kg)of Food in one Kerbin day.
 
-<a name="graphic">
-![](the flow chart url goes here)</a>
+###Flow of materials (image)
+![](the flow chart url goes here)

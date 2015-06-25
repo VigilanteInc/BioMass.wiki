@@ -2,18 +2,18 @@ The MicroBiome part is where microbes (and maybe mystery goo?) work to break org
 
 <table><tr><td>
 <ul>
-<li>Hard and Medium
+<li><a href="#hard-and-medium">Hard and Medium</a>
 <ul>
-<li>Description
-<li>Assumptions
-<li>The Equations
+<li><a href="#description">Description</a>
+<li><a href="#assumptions-and-simplifications">Assumptions</a>
+<li><a href="the-equations">The Equations</a>
 <ul>
-<li>BioMass, BioCake, Seed, and Food Breakdown
-<li>LiquidFuel Breakdown
-<li>Waste Breakdown
-<li>Kethane Production and Breakdown
+<li><a href="#biomass-biocake-seed-and-food-breakdown">BioMass, BioCake, Seed, and Food Breakdown</a>
+<li><a href="#liquidfuel-breakdown">LiquidFuel Breakdown</a>
+<li><a href="#waste-breakdown">Waste Breakdown</a>
+<li><a href="#kethane-production-and-breakdown">Kethane Production and Breakdown</a>
 </ul>
-<li>The Water Valve
+<li><a href="#the-water-valve">The Water Valve</a>
 </ul>
 </ul>
 </td><td>
@@ -21,7 +21,7 @@ The MicroBiome part is where microbes (and maybe mystery goo?) work to break org
 </td></tr></table>
 
 ## Hard and Medium
-Description:
+######Description:
 > Regardless of how tidy you are, there's always a little something that you need to store, but you'd rather not. This is doubly true in space when you are dealing with biological waste. Once filled with water, the microbiome provides a suitable environment to cultivate Mystery Goo™, which happily decomposes biowaste, generating hydrogen and carbon dioxide in the presence of oxygen, or generates kethane under anaerobic conditions. One can also add water to the device to generate waste water...if you're into that sort of thing.
 
 There are eight different biochemical processes simulated in this part, none of which are directly player-controllable. There is an additional process allowing one to make waste water, which is able to be controlled by the player.
@@ -54,4 +54,3 @@ CO<sub>2</sub> + 2(H<sub>2</sub>) <---> CH<sub>4</sub> + O<sub>2</sub>
 
 ######The Water Valve
 Turning on the water valve will allow **water** and **Waste** to mix, producing **WasteWater** for use in the Greenhouses.
-

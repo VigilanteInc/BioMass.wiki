@@ -9,7 +9,7 @@ The Cryogenic Gas Separator is meant to be used on the surface of Kerbin to extr
 </ul>
 </ul>
 </td><td>
-<img src="url.goes.here">
+<img src="https://lh3.googleusercontent.com/-Cl4sHoFhHvI/VYxflYNbMVI/AAAAAAAAKFk/jUfGIsYTHRw/s373/Screenshot%2525202015-06-25%25252013.02.26.png">
 </td></tr></table>
 
 ## Hard and medium

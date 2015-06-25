@@ -1,0 +1,16 @@
+BioMass
+BioCake
+Seeds
+CarbonDioxide
+Oxygen
+Hydrogen
+KethaneGas
+Kethane
+Food
+Water
+Waste
+WasteWater
+LiquidCO2
+Light
+Nutrients
+MicroFlora

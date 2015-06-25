@@ -29,7 +29,7 @@ There are eight different biochemical processes simulated in this part, none of 
 
 ###Assumptions and simplifications
 * **BioMass** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the Kerbal density of green bamboo
-* **BioMass** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the Kerbal density of dry bamboo
+* **BioCake** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the Kerbal density of dry bamboo
 * **Seeds** are simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses an average Kerbal density for seeds
 * **Food** is simplified to be sugar: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but uses the density provided by TAC-Life Support
 * **LiquidFuel** is kerosene(RP-1): C<sub>12</sub>H<sub>26</sub>, and uses the Kerbal density

@@ -68,11 +68,11 @@ Part differences by difficulty, at a glance
 |-
 | Round CO2 Tank || ✓ || ✓ || ✓ || ✓ 
 |-
-| Round O2 Tank || ✓ || ✓ || ✗ || ✗ 
+| Round O2/oxidizer Tank || ✓ || ✓ || ✓ || ✓ 
 |-
 | Long CO2 Tank || ✓ || ✓ || ✓ || ✓ 
 |-
-| Long O2 Tank || ✓ || ✓ || ✗ || ✗ 
+| Long O2/oxidizer Tank || ✓ || ✓ || ✓ || ✓ 
 |-
 | Long H2O Tank || ✓ || ✓ || ✓ || ✓ 
 |-

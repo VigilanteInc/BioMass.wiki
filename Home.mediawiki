@@ -4,7 +4,7 @@ A biology-related mod for Kerbal Space Program
 
 *[[3-Classic parts and their interconnections| Flow chart]] showing all "classic" part interactions, and connections with TAC Life Support
 *Medium and Hard level of difficulty have more complex interactions:
-**[[compressorFlow| Compressor flow chart]] showing the gas inputs and outputs
+**[[4-Difficulty-levels-compressorFlow| Compressor flow chart]] showing the gas inputs and outputs
 **The heart of BioMass, the [[greenhouseFlow| Greenhouse flow chart]] can seem intimidating, but is relatively straight forward.
 **The [[microBiomeFlow| microbiome flow chart]] shows how things are broken down, and what the resulting products are.
 **The [[bioReactorFlow| bioreactor flow chart]] shows how you can use outputs from other parts to generate various fuels while in space.

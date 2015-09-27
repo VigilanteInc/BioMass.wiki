@@ -15,7 +15,7 @@ The summary version is as follows:
 </table>
 <fontsize=-2>*BioMass cheats and says Monopropellant is hydrogen gas for now. Hopefully we will fix this in a future release.</font>
 
-When doing chemical reactions, the masses and numbers of atoms on each side need to equal one another. For example, you can't get LiquidFuel as an output unless you have carbons and hydrogens in the output. If all you have are oxygens, you are out of luck.
+When doing chemical reactions, the masses and numbers of atoms on each side need to equal one another. For example, you can't get LiquidFuel as an output unless you have carbons and hydrogens in the input. If all you have are oxygens, you are out of luck.
 
 Since we needed to know what the inputs could be, we made some assumptions about BioMass specific inputs, and resources made by other mods we wanted to be able to work with:
 <table width=500>

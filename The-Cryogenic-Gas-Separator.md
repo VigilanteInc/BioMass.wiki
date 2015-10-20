@@ -42,7 +42,7 @@ Kerbin:
      <tr><td><i>KethaneGas</i>:</td><td>0.0000179</td><td>0.0000008</td></tr>
      <tr><td>XenonGas:</td><td>0.000009</td><td>0.0000004</td></tr>
      <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td><td>0.00000025</td></tr>
-     <tr><td colspan=3>(1)pv=nrt; p=1atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =22.4L/mol</td></tr>
+     <tr><td colspan=3>(1)pv=nrt; p=1atm,r=0.0821 L * atm * mol-1 * K-1;t=273 kelvin. (r * t)/p=v/n =22.4L/mol</td></tr>
      </table>
 Duna:
      <table>
@@ -56,7 +56,7 @@ Duna:
      <tr><td>_KethaneGas_:</td><td>0.0000179</td><td></td></tr>
      <tr><td>XenonGas:</td><td>0.000008</td><td></td></tr>
      <tr><td>_Hydrogen_:</td><td>0.0000055</td><td></td></tr>
-     <tr><td colspan=3>(2)pv=nrt; p=0.2atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =112.0665L/mol</td></tr>
+     <tr><td colspan=3>(2)pv=nrt; p=0.2atm,r=0.0821 L * atm * mol-1 * K-1;t=273 kelvin. (r * t)/p=v/n =112.0665L/mol</td></tr>
      </table>
     (3)NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin, even though there is actually more CO2 (in terms of number of molecules) on Kerbin than on Duna.
 

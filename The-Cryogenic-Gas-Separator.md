@@ -25,11 +25,11 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 * KethaneGas is the same as real-world methane
 
 ###Atmospheric Definitions.
-Resources which the BioMass mod can compress/store are marked in **BOLD**
+Resources which the BioMass mod can compress/store are marked in _italic_
 
 *Kerbin:
      <table>
-     <tr><td>Resource</td><td>Percent</td></tr>
+     <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>
      <tr><td>**Oxygen**:</td><td>20.95</td></tr>
      <tr><td>**Water**:</td><td>1.0 to 5.0</td></tr>

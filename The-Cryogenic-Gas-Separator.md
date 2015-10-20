@@ -27,7 +27,7 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 ###Atmospheric Definitions.
 Resources which the BioMass mod can compress/store are marked in _italic_
 
-*Kerbin:
+####Kerbin:
      <table>
      <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>
@@ -44,7 +44,7 @@ Resources which the BioMass mod can compress/store are marked in _italic_
      <tr><td>**Hydrogen**:</td><td>0.0000055</td></tr>
      </table>
 
-*Duna:
+####Duna:
      <table>
      <tr><td>Resource</td><td>Percent</td></tr>
      <tr><td>CarbonDioxide:</td><td>95.97</td></tr> 
@@ -59,10 +59,10 @@ Resources which the BioMass mod can compress/store are marked in _italic_
      </table>
     NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin, even though there is actually more CO2 (in terms of number of molecules) on Kerbin than on Duna.
 
-*Laythe: TBA
+####Laythe: TBA
 
-*Eve: TBA
+####Eve: TBA
 
-*Jool: TBA
+####Jool: TBA
 
 ### Users of the Community Resource Pack (CRP) should be aware that BioMass provides files that define the composition of gasses on planets by a planetary basis versus by a resource basis. If you would rather use the CRP, you can delete the BioMass files at /BioMass/Resources/AtmosphereDefinitions/, though doing so will remove the ability to recover some gasses.

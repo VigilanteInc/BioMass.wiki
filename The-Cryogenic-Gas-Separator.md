@@ -25,40 +25,38 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 * KethaneGas is the same as real-world methane
 
 ###Atmospheric Definitions.
-Resources which the BioMass mod can compress/store are marked in _italic_
+Resources which the BioMass mod can compress/store are marked in _italic_(1)
 Kerbin:
      <table>
      <tr>
-     <td><b>Resource</b></td><td><b>Percent</b></td><td><b>Moles at planetary pressure(1)</b></tr>
-     <tr><td>Nitrogen:</td><td>78.08</td><td>3.4857</td></tr>
-     <tr><td><i>Oxygen</i>:</td><td>20.95</td><td>0.9352</td></tr>
-     <tr><td><i>Water</i>:</td><td>1.0 to 5.0</td><td>0.0446 to 0.2232</td></tr>
-     <tr><td>ArgonGas:</td><td>2.0</td><td>0.0893</td></tr>
-     <tr><td><i>CarbonDioxide</i>:</td><td>0.0397</td><td>0.0018</td></tr> 
-     <tr><td>NeonGas:</td><td>0.001818</td><td>0.00008</td></tr>
-     <tr><td>HeliumGas:</td><td>0.000524</td><td>0.00002</td></tr>
-     <tr><td>KryptonGas:</td><td>0.000114</td><td>0.000005</td></tr>
-     <tr><td>CarbonMonoxide:</td><td>0.00002</td><td>0.0000009</td></tr>
-     <tr><td><i>KethaneGas</i>:</td><td>0.0000179</td><td>0.0000008</td></tr>
-     <tr><td>XenonGas:</td><td>0.000009</td><td>0.0000004</td></tr>
-     <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td><td>0.00000025</td></tr>
-     <tr><td colspan=3>(1)pv=nrt; p=1atm,r=0.0821 L * atm * mol-1 * K-1;t=273 kelvin. (r * t)/p=v/n =22.4L/mol</td></tr>
+     <td><b>Resource</b></td><td><b>Percent</b></td><td></tr>
+     <tr><td>Nitrogen:</td><td>78.08</td></tr>
+     <tr><td><i>Oxygen</i>:</td><td>20.95</td></tr>
+     <tr><td><i>Water</i>:</td><td>1.0 to 5.0</td></tr>
+     <tr><td>ArgonGas:</td><td>2.0</td></tr>
+     <tr><td><i>CarbonDioxide</i>:</td><td>0.0397</td></tr> 
+     <tr><td>NeonGas:</td><td>0.001818</td></tr>
+     <tr><td>HeliumGas:</td><td>0.000524</td></tr>
+     <tr><td>KryptonGas:</td><td>0.000114</td></tr>
+     <tr><td>CarbonMonoxide:</td><td>0.00002</td></tr>
+     <tr><td><i>KethaneGas</i>:</td><td>0.0000179</td></tr>
+     <tr><td>XenonGas:</td><td>0.000009</td></tr>
+     <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td></tr>
      </table>
 Duna:
      <table>
-     <tr><td>**Resource**</td><td>**Percent**</td><td>**Moles at planetary pressure(2,3)**</tr>
-     <tr><td>_CarbonDioxide_:</td><td>95.97</td><td></td></tr> 
-     <tr><td>Nitrogen:</td><td>1.89</td><td></td></tr>
-     <tr><td>_Oxygen_:</td><td>0.146</td><td></td></tr>
-     <tr><td>CarbonMonoxide:</td><td>0.06</td><td></td></tr>
-     <tr><td>ArgonGas:</td><td>0.02</td><td></td></tr>
-     <tr><td>_Water_:</td><td>0.0001 to 0.0005</td><td></td></tr>
-     <tr><td>_KethaneGas_:</td><td>0.0000179</td><td></td></tr>
-     <tr><td>XenonGas:</td><td>0.000008</td><td></td></tr>
-     <tr><td>_Hydrogen_:</td><td>0.0000055</td><td></td></tr>
-     <tr><td colspan=3>(2)pv=nrt; p=0.2atm,r=0.0821 L * atm * mol-1 * K-1;t=273 kelvin. (r * t)/p=v/n =112.0665L/mol</td></tr>
+     <tr><td>**Resource**</td><td>**Percent**</td></tr>
+     <tr><td>_CarbonDioxide_:</td><td>95.97</td></tr> 
+     <tr><td>Nitrogen:</td><td>1.89</td></tr>
+     <tr><td>_Oxygen_:</td><td>0.146</td></tr>
+     <tr><td>CarbonMonoxide:</td><td>0.06</td></tr>
+     <tr><td>ArgonGas:</td><td>0.02</td></tr>
+     <tr><td>_Water_:</td><td>0.0001 to 0.0005</td></tr>
+     <tr><td>_KethaneGas_:</td><td>0.0000179</td></tr>
+     <tr><td>XenonGas:</td><td>0.000008</td></tr>
+     <tr><td>_Hydrogen_:</td><td>0.0000055</td></tr>
      </table>
-    (3)NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin, even though there is actually more CO2 (in terms of number of molecules) on Kerbin than on Duna.
+    (1)NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin even though the difference in atmospheric pressure should make recovery of CO2 on Duna be around the same rate as recovery of Oxygen on Kerbin.
 
 Laythe: TBA
 

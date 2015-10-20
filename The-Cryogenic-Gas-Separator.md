@@ -30,17 +30,17 @@ Resources which the BioMass mod can compress/store are marked in _italic_
      <table>
      <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>
-     <tr><td>**Oxygen**:</td><td>20.95</td></tr>
-     <tr><td>**Water**:</td><td>1.0 to 5.0</td></tr>
+     <tr><td>_Oxygen_:</td><td>20.95</td></tr>
+     <tr><td>_Water_:</td><td>1.0 to 5.0</td></tr>
      <tr><td>ArgonGas:</td><td>2.0</td></tr>
-     <tr><td>**CarbonDioxide**:</td><td>0.0397</td></tr> 
+     <tr><td>_CarbonDioxide_:</td><td>0.0397</td></tr> 
      <tr><td>NeonGas:</td><td>0.001818</td></tr>
      <tr><td>HeliumGas:</td><td>0.000524</td></tr>
      <tr><td>KryptonGas:</td><td>0.000114</td></tr>
      <tr><td>CarbonMonoxide:</td><td>0.00002</td></tr>
-     <tr><td>**KethaneGas**:</td><td>0.0000179</td></tr>
+     <tr><td>_KethaneGas_:</td><td>0.0000179</td></tr>
      <tr><td>XenonGas:</td><td>0.000009</td></tr>
-     <tr><td>**Hydrogen**:</td><td>0.0000055</td></tr>
+     <tr><td>_Hydrogen_:</td><td>0.0000055</td></tr>
      </table>
 
 ####Duna:

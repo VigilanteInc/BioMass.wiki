@@ -26,10 +26,6 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 
 ###Atmospheric Definitions.
 Resources which the BioMass mod can compress/store are marked in _italic_
-**test**
-<table>
-
-<tr><td valign=top>
 Kerbin:
      <table>
      <tr>
@@ -48,7 +44,6 @@ Kerbin:
      <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td><td>0.00000025</td></tr>
      <tr><td colspan=3>(1)pv=nrt; p=1atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =22.4L/mol</td></tr>
      </table>
-</td><td valign=top>
 Duna:
      <table>
      <tr><td>**Resource**</td><td>**Percent**</td><td>**Moles at planetary pressure(2,3)**</tr>
@@ -61,15 +56,14 @@ Duna:
      <tr><td>_KethaneGas_:</td><td>0.0000179</td><td></td></tr>
      <tr><td>XenonGas:</td><td>0.000008</td><td></td></tr>
      <tr><td>_Hydrogen_:</td><td>0.0000055</td><td></td></tr>
-     <tr>(2)pv=nrt; p=0.2atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =112.0665L/mol</tr>
+     <tr><td colspan=3>(2)pv=nrt; p=0.2atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =112.0665L/mol</td></tr>
      </table>
     (3)NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin, even though there is actually more CO2 (in terms of number of molecules) on Kerbin than on Duna.
-</td></tr></table>
 
-####Laythe: TBA
+Laythe: TBA
 
-####Eve: TBA
+Eve: TBA
 
-####Jool: TBA
+Jool: TBA
 
 ### Users of the Community Resource Pack (CRP) should be aware that BioMass provides files that define the composition of gasses on planets by a planetary basis versus by a resource basis. If you would rather use the CRP, you can delete the BioMass files at /BioMass/Resources/AtmosphereDefinitions/, though doing so will remove the ability to recover some gasses.

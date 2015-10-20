@@ -26,12 +26,15 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 
 ###Atmospheric Definitions.
 Resources which the BioMass mod can compress/store are marked in _italic_
-
+**test**
 <table>
-<tr><td valign=top>
+**test**
+<tr>**test**<td valign=top>**test**
 Kerbin:
      <table>
-     <tr><td>**Resource**</td><td>**Percent**</td></tr>
+**test**
+     <tr>
+**test**<td>**Resource**</td><td>**Percent**</td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>
      <tr><td>_Oxygen_:</td><td>20.95</td></tr>
      <tr><td>_Water_:</td><td>1.0 to 5.0</td></tr>

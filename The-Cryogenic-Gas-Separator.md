@@ -28,6 +28,7 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 Resources which the BioMass mod can compress/store are marked in _italic_
 
 ####Kerbin:
+
      <table>
      <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>

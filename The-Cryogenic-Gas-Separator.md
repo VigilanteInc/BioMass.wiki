@@ -46,7 +46,7 @@ Kerbin:
      <tr><td><i>KethaneGas</i>:</td><td>0.0000179</td><td>0.0000008</td></tr>
      <tr><td>XenonGas:</td><td>0.000009</td><td>0.0000004</td></tr>
      <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td><td>0.00000025</td></tr>
-     <tr>(1)pv=nrt; p=1atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =22.4L/mol</tr>
+     <tr><td colspan=3>(1)pv=nrt; p=1atm,r=0.0821 L*atm*mol-1*K-1;t=273 kelvin. (r*t)/p=v/n =22.4L/mol</td></tr>
      </table>
 </td><td valign=top>
 Duna:

@@ -1,4 +1,4 @@
-The Cryogenic Gas Separator is meant to be used on the surface of Kerbin to extract atmospheric gasses for compression to fill various storage tanks. There are plans to allow the part to work in more complex ways with mods like Interstellar, the Open Resource System, or the KSP 1.0 stock resource system.
+The Cryogenic Gas Separator is meant to be used in the atmospheres of planets to extract atmospheric gasses for compression to fill various storage tanks.
 
 <table><tr><td>
 <ul>
@@ -14,12 +14,57 @@ The Cryogenic Gas Separator is meant to be used on the surface of Kerbin to extr
 
 ## Hard and medium
 ######Description
-> In the process of working on ways to keep snacks refreshingly cool even on the hottest days, Stodola discovered that they could cool things to such a degree that they could fractionate and seperate gasses, which could then be compressed and stored.
+> In the process of working on ways to keep snacks refreshingly cool even on the hottest days, Stodola discovered that they could cool things to such a degree that they could fractionate and separate gasses, which could then be compressed and stored.
+
+Because of the way the stock resource harvesting system is set up, it is unwieldy to have a single part that can extract all gasses. For that reason, there are two Cryogenic Gas Separator: a L and a R version. The L version will recover the six most common gasses in Kerbin's atmosphere (Nitrogen, Oxygen, CarbonDioxide, ArgonGas, KethaneGas, and water vapour). The R version will recover the next six most common gasses: XenonGas, KrypronGas, CarbonMonoxide, NeonGas, Hydrogen, Helium
 
 ### Assumptions and simplifications
 * The atmosphere of Kerbin has the same composition as Earth
+* The atmosphere of Duna has the same composition as Mars
 * XenonGas in the same real-world Helium
 * KethaneGas is the same as real-world methane
+
+###Atmospheric Definitions.
+Resources which the BioMass mod can compress/store are marked in **BOLD**
+
+Kerbin:
+     <table>
+     <tr><td>Resource</td><td>Percent</td></tr>
+     <tr><td>Nitrogen:</td><td>78.08</td></tr>
+     <tr><td>**Oxygen**:</td><td>20.95</td></tr>
+     <tr><td>**Water**:</td><td>1.0 to 5.0</td></tr>
+     <tr><td>ArgonGas:</td><td>2.0</td></tr>
+     <tr><td>**CarbonDioxide**:</td><td>0.0397</td></tr> 
+     <tr><td>NeonGas:</td><td>0.001818</td></tr>
+     <tr><td>HeliumGas:</td><td>0.000524</td></tr>
+     <tr><td>KryptonGas:</td><td>0.000114</td></tr>
+     <tr><td>CarbonMonoxide:</td><td>0.00002</td></tr>
+     <tr><td>**KethaneGas**:</td><td>0.0000179</td></tr>
+     <tr><td>XenonGas:</td><td>0.000009</td></tr>
+     <tr><td>**Hydrogen**:</td><td>0.0000055</td></tr>
+     </table>
+Duna:
+     <table>
+     <tr><td>Resource</td><td>Percent</td></tr>
+     <tr><td>CarbonDioxide:</td><td>95.97</td></tr> 
+     <tr><td>Nitrogen:</td><td>1.89</td></tr>
+     <tr><td>Oxygen:</td><td>0.146</td></tr>
+     <tr><td>CarbonMonoxide:</td><td>0.06</td></tr>
+     <tr><td>ArgonGas:</td><td>0.02</td></tr>
+     <tr><td> Water:</td><td>0.0001 to 0.0005</td></tr>
+     <tr><td>KethaneGas:</td><td>0.0000179</td></tr>
+     <tr><td>XenonGas:</td><td>0.000008</td></tr>
+     <tr><td>Hydrogen:</td><td>0.0000055</td></tr>
+     </table>
+    NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin, even though there is actually more CO2 (in terms of number of molecules) on Kerbin than on Duna.
+
+Laythe: TBA
+
+Eve: TBA
+
+Jool:
+
+### Users of the Community Resource Pack (CRP) should be aware that BioMass provides files that define the composition of gasses on planets by a planetary basis versus by a resource basis. If you would rather use the CRP, you can delete the BioMass files at /BioMass/Resources/AtmosphereDefinitions/, though doing so will remove the ability to recover some gasses.
 * Nitrogen is 78.084%
 * Oxygen is 20.95%
 * Water is 1%
@@ -27,4 +72,3 @@ The Cryogenic Gas Separator is meant to be used on the surface of Kerbin to extr
 * XenonGas is 0.000524%
 * Hydrogen is 0.000055%
 * KethaneGas is 0.0001745%
-

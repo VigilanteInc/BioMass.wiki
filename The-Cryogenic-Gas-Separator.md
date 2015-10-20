@@ -30,7 +30,7 @@ Resources which the BioMass mod can compress/store are marked in _italic_
 <tr><td valign=top>
 Kerbin:
      <table>
-     <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
+     <tr><td>**Resource**</td><td>**Percent**</td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>
      <tr><td>_Oxygen_:</td><td>20.95</td></tr>
      <tr><td>_Water_:</td><td>1.0 to 5.0</td></tr>

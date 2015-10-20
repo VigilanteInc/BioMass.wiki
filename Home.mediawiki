@@ -9,7 +9,6 @@ A biology-related mod for Kerbal Space Program
 **The [[The-MicroBiome| microbiome flow chart]] shows how things are broken down, and what the resulting products are.
 **The [[The-BioReactor| bioreactor flow chart]] shows how you can use outputs from other parts to generate various fuels while in space.
 **The [[The-Koylent-Maker| koylent flow chart]] shows just how easy it is to make snacks in space.
-**The [[Cryogenic-Atmospheric-Extractor|Cryogenic Atmospheric Extractor]] is used to recover gasses and water vapour from the atmosphere of planets
 
 
 Part differences by difficulty, at a glance

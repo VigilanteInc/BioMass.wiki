@@ -27,8 +27,8 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 ###Atmospheric Definitions.
 Resources which the BioMass mod can compress/store are marked in _italic_
 <table>
-<tr><td>
-* Kerbin:
+<tr><td align=top>
+Kerbin:
      <table>
      <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
      <tr><td>Nitrogen:</td><td>78.08</td></tr>
@@ -44,19 +44,19 @@ Resources which the BioMass mod can compress/store are marked in _italic_
      <tr><td>XenonGas:</td><td>0.000009</td></tr>
      <tr><td>_Hydrogen_:</td><td>0.0000055</td></tr>
      </table>
-</td><td>
+</td><td align=top>
 Duna:
      <table>
-     <tr><td>Resource</td><td>Percent</td></tr>
-     <tr><td>CarbonDioxide:</td><td>95.97</td></tr> 
+     <tr><td>**Resource**</td><td>**Percent**</td></tr>
+     <tr><td>_CarbonDioxide_:</td><td>95.97</td></tr> 
      <tr><td>Nitrogen:</td><td>1.89</td></tr>
-     <tr><td>Oxygen:</td><td>0.146</td></tr>
+     <tr><td>_Oxygen_:</td><td>0.146</td></tr>
      <tr><td>CarbonMonoxide:</td><td>0.06</td></tr>
      <tr><td>ArgonGas:</td><td>0.02</td></tr>
-     <tr><td> Water:</td><td>0.0001 to 0.0005</td></tr>
-     <tr><td>KethaneGas:</td><td>0.0000179</td></tr>
+     <tr><td>_Water_:</td><td>0.0001 to 0.0005</td></tr>
+     <tr><td>_KethaneGas_:</td><td>0.0000179</td></tr>
      <tr><td>XenonGas:</td><td>0.000008</td></tr>
-     <tr><td>Hydrogen:</td><td>0.0000055</td></tr>
+     <tr><td>_Hydrogen_:</td><td>0.0000055</td></tr>
      </table>
     NOTE: There is a bug in the stock KSP resource harvesting system for gasses. The game does not take lower atmospheric pressure into account and only looks at the percent of gas. For this reason, recovering CO2 on Duna happens _far_ faster than on Kerbin, even though there is actually more CO2 (in terms of number of molecules) on Kerbin than on Duna.
 </td></tr></table>

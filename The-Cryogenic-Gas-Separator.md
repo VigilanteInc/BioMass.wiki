@@ -27,7 +27,7 @@ Because of the way the stock resource harvesting system is set up, it is unwield
 ###Atmospheric Definitions.
 Resources which the BioMass mod can compress/store are marked in _italic_
 <table>
-<tr><td align=top>
+<tr><td valign=top>
 Kerbin:
      <table>
      <tr><td><b>Resource</b></td><td><b>Percent</b></td></tr>
@@ -44,7 +44,7 @@ Kerbin:
      <tr><td>XenonGas:</td><td>0.000009</td></tr>
      <tr><td>_Hydrogen_:</td><td>0.0000055</td></tr>
      </table>
-</td><td align=top>
+</td><td valign=top>
 Duna:
      <table>
      <tr><td>**Resource**</td><td>**Percent**</td></tr>

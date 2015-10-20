@@ -34,18 +34,18 @@ Kerbin:
      <table>
      <tr>
      <td><b>Resource</b></td><td><b>Percent</b></td><td><b>Moles</b></tr>
-     <tr><td>Nitrogen:</td><td>78.08</td><td></td></tr>
-     <tr><td><i>Oxygen</i>:</td><td>20.95</td><td></td></tr>
-     <tr><td><i>Water</i>:</td><td>1.0 to 5.0</td><td></td></tr>
-     <tr><td>ArgonGas:</td><td>2.0</td><td></td></tr>
-     <tr><td><i>CarbonDioxide</i>:</td><td>0.0397</td><td></td></tr> 
-     <tr><td>NeonGas:</td><td>0.001818</td><td></td></tr>
-     <tr><td>HeliumGas:</td><td>0.000524</td><td></td></tr>
-     <tr><td>KryptonGas:</td><td>0.000114</td><td></td></tr>
-     <tr><td>CarbonMonoxide:</td><td>0.00002</td><td></td></tr>
-     <tr><td><i>KethaneGas</i>:</td><td>0.0000179</td><td></td></tr>
-     <tr><td>XenonGas:</td><td>0.000009</td><td></td></tr>
-     <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td><td></td></tr>
+     <tr><td>Nitrogen:</td><td>78.08</td><td>3.4857</td></tr>
+     <tr><td><i>Oxygen</i>:</td><td>20.95</td><td>0.9352</td></tr>
+     <tr><td><i>Water</i>:</td><td>1.0 to 5.0</td><td>0.0446 to 0.2232</td></tr>
+     <tr><td>ArgonGas:</td><td>2.0</td><td>0.0893</td></tr>
+     <tr><td><i>CarbonDioxide</i>:</td><td>0.0397</td><td>0.0018</td></tr> 
+     <tr><td>NeonGas:</td><td>0.001818</td><td>0.00008</td></tr>
+     <tr><td>HeliumGas:</td><td>0.000524</td><td>0.00002</td></tr>
+     <tr><td>KryptonGas:</td><td>0.000114</td><td>0.000005</td></tr>
+     <tr><td>CarbonMonoxide:</td><td>0.00002</td><td>0.0000009</td></tr>
+     <tr><td><i>KethaneGas</i>:</td><td>0.0000179</td><td>0.0000008</td></tr>
+     <tr><td>XenonGas:</td><td>0.000009</td><td>0.0000004</td></tr>
+     <tr><td><i>Hydrogen</i>:</td><td>0.0000055</td><td>0.00000025</td></tr>
      </table>
 </td><td valign=top>
 Duna:
